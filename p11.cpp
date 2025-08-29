@@ -4,7 +4,7 @@ using namespace std;
 struct Alumno {
     string nombre;
     int edad;
-    float promedio;
+    double promedio;
 };
 
 int main() {
